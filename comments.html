@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>सबै टिप्पणीहरू – मुकुन्दशरण उपाध्याय</title>
+<meta name="description" content="मुकुन्दशरण उपाध्यायको साहित्यिक विरासतमा आएका सबै टिप्पणीहरू।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#142235;--mid:#0C1725;--ivory:#F5F0E5;--gold:#B89455;--parch:#DDD2BC;--char:#282A2C;box-sizing:border-box}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;min-height:100vh;background:var(--mid);color:var(--parch);font:400 1rem/1.9 'Noto Sans Devanagari',sans-serif}
+main{width:min(100% - 2rem,1000px);margin:0 auto;padding:clamp(2rem,7vw,5rem) 0}
+h1{font:600 clamp(1.8rem,5vw,3rem)/1.4 'Noto Serif Devanagari',serif;color:#fff;margin:2rem 0 .4rem}
+p{margin:.4rem 0}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.7rem 1.1rem;border:1px solid var(--gold);background:transparent;color:var(--gold);font:500 1rem 'Noto Sans Devanagari',sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--gold);color:var(--mid)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#gb-status{min-height:1.8em;margin:1rem 0}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1rem;margin-top:1.5rem}
+.note{background:var(--ivory);color:var(--char);padding:1.1rem 1.2rem;border-top:2px solid var(--gold);font:400 .95rem/1.8 'Noto Serif Devanagari',serif}
+.note small{display:block;color:#7a5f2e;margin-top:.5rem;font:400 .85rem/1.6 'Noto Sans Devanagari',sans-serif}
+</style>
+</head>
+<body>
+<main>
+<a class="btn" href="index.html#legacy">← मुख्य पृष्ठमा फर्कनुहोस्</a>
+<h1>सबै टिप्पणीहरू</h1>
+<p>नामअनुसार वर्णक्रममा मिलाइएका टिप्पणीहरू।</p>
+<div class="actions">
+<button id="gb-export" class="btn" type="button">टिप्पणीहरूको ब्याकअप डाउनलोड</button>
+</div>
+<p id="gb-status" role="status" aria-live="polite">टिप्पणी लोड हुँदैछन्…</p>
+<div class="wall" id="all-comments" aria-live="polite"></div>
+</main>
+<script src="guestbook.js"></script>
+</body>
+</html>
